@@ -1,3 +1,9 @@
+"""Write the smart fridge's 2 AM family group-chat line to /output/entry.txt.
+
+Opening #4 is the evidence; the leftovers entering witness protection
+is the verdict on being stared at like suspects in a lineup.
+"""
+
 import os
 
 LINE = (
