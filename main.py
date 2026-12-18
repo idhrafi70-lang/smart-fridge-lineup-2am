@@ -1,15 +1,15 @@
 """Write the smart fridge's 2 AM family group-chat line to /output/entry.txt.
 
-Opening #4 is the evidence; the leftovers entering witness protection
-is the verdict on being stared at like suspects in a lineup.
+Opening #4 is the evidence; the cheesecake possibly changing its mind
+in the last 11 minutes is the verdict on checking without choosing.
 """
 
 import os
 
 LINE = (
-    "Family, opening #4 at 2 AM: the leftovers have entered witness "
-    "protection, because you keep staring like you're picking a suspect "
-    "from a lineup."
+    "Family update, 2 AM, opening #4: he is not hungry, he is just "
+    "checking whether the cheesecake changed its mind in the last "
+    "11 minutes."
 )
 
 
